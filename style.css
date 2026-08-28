@@ -1,0 +1,26 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+body {
+  background-color: aliceblue;
+}
+.rise {
+  text-align: center;
+  margin: 1rem 0px;
+  align-items: center;
+  text-transform: uppercase;
+  font-size: 7rem;
+  color: aliceblue;
+  background-color: orangered;
+  border-radius: 16px;
+}
+.rise::selection {
+  color: orangered;
+  background-color: aliceblue;
+}
+hr {
+  margin: 1rem 0px;
+}
